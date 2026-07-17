@@ -12,7 +12,7 @@
 class AppConfig {
   AppConfig._();
 
-  static const String baseUrl = 'http://192.168.1.143/speaker_web';
+  static const String baseUrl = 'http://192.168.1.225/speaker_web';
   static const String labelFooter =
       "Copyright © Kwannamom.com @2026,\nAll right reserved.";
   static const String labelLogin = "Authentication By Admin.";
