@@ -1,0 +1,67 @@
+name: speaker_app
+description: iOS-style Flutter front-end for the Speaker announcement system.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  image_picker: ^1.1.2
+  animations: ^2.2.0
+  flutter_launcher_icons: ^0.13.1
+  url_launcher: ^6.3.2
+
+flutter_launcher_icons:
+  # android: "launcher_icon"
+  # ios: true
+  # image_path: "assets/images/logo.png"
+  # adaptive_icon_background: "#FFFFFF"  # สีพื้นหลัง
+  # adaptive_icon_foreground: "assets/images/logo.png"
+  # min_sdk_android: 21
+
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 21 # android version min (optional)
+  web:
+    generate: true
+    image_path: "assets/images/logo.png"
+    background_color: "#hexcode"
+    theme_color: "#hexcode"
+  windows:
+    generate: true
+    image_path: "assets/images/logo.png"
+    icon_size: 48 # min:48, max:256, default: 48
+  macos:
+    generate: true
+    image_path: "assets/images/logo.png"
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+
+  fonts:
+    - family: THSarabunNew
+      fonts:
+        - asset: assets/fonts/THSarabunNew/THSarabunNew.ttf
+          weight: 400
+        - asset: assets/fonts/THSarabunNew/THSarabunNewBold.ttf
+          weight: 700
+        - asset: assets/fonts/THSarabunNew/THSarabunNewItalic.ttf
+          style: italic
+        - asset: assets/fonts/THSarabunNew/THSarabunNewBoldItalic.ttf
+          weight: 700
+          style: italic
